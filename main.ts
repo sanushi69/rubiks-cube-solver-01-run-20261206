@@ -324,8 +324,8 @@ function buildPruneTables(T) {
 // budget is ~2 s per cube and the whole 10-cube set stays well inside the
 // 60 s wall (the grader's sandbox is slower than this machine: keep the
 // slowest execution at about a third of the wall).
-const CUBE_NODE_BUDGET = 15000000;
-const ENUM_NODE_CAP = 2000000;
+const CUBE_NODE_BUDGET = 12000000;
+const ENUM_NODE_CAP = 1500000;
 const ENUM_MAX_STATES = 3000;
 // Nodes a single phase-2 attempt may spend before giving up on that G1
 // state and moving on to the next one (a bad G1 state must not eat the run).
