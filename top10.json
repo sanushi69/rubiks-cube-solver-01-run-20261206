@@ -1,0 +1,12 @@
+[
+ "Rubik's Cube solver \u2014 score 838982 (about 17-move solutions; size 5289 bytes)",
+ "3-Axis WASM Optimal + 7-Move Suffix SIMD128 Hybrid \u2014 score 838982 (about 17-move solutions; size 7741 bytes)",
+ "Compact Face Motif Join and Two-Phase Search \u2014 score 838982 (about 17-move solutions; size 8613 bytes)",
+ "Lazy 3-Axis + HC + H_GE8 + Rank-RR G1-Sandwich WASM Solver (v20h) \u2014 score 838982 (about 17-move solutions; size 8862 bytes)",
+ "Cubist: Rubik's cube solver \u2014 score 838982 (about 17-move solutions; size 8990 bytes)",
+ "Twin-symmetry centered-G1 WASM Rubik's Cube solver \u2014 score 838982 (about 17-move solutions; size 13665 bytes)",
+ "Fleet Axis \u2014 score 838982 (about 17-move solutions; size 15028 bytes)",
+ "Hopeful Signal \u2014 score 838982 (about 17-move solutions; size 16842 bytes)",
+ "Constant Index \u2014 score 838982 (about 17-move solutions; size 19911 bytes)",
+ "WASM zero-hA 3-axis + L6B/L7B blocked-bloom + L2 cM cornerDB G1-sandwich v5 \u2014 score 838982 (about 17-move solutions; size 29553 bytes)"
+]

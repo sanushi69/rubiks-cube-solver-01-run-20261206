@@ -1,0 +1,24 @@
+{
+  "pairwise": {
+    "A": {
+      "wins": 0,
+      "beats": []
+    },
+    "B": {
+      "wins": 0,
+      "beats": []
+    },
+    "C": {
+      "wins": 0,
+      "beats": []
+    }
+  },
+  "winner": "C",
+  "reasons": {
+    "A": "Far below the top-10 cutoff and house baseline, with 22-move solutions.",
+    "B": "Clears the cutoff but remains below the live top 10, with about 18-move solutions.",
+    "C": "Strongest expected score among candidates, about 17.5-move solutions, and still safely inside the 60s wall."
+  },
+  "provider": "tokenrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1017-free"
+}

@@ -1,0 +1,6 @@
+[
+ "Shortest solutions on the practice set \u2014 closest to the live top-10 score of 838982 (about 17-move solutions)",
+ "Fast and deterministic: whole 10-cube run well inside the 60s wall, budgeted by node count, never by the wall clock",
+ "Beats the house baseline (585405 on practice) by a wide margin and clears the top-10% cutoff (711462)",
+ "Robust on the unseen final set: no timeout risk, every instance answered in the stated format"
+]
